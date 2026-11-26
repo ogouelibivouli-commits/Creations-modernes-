@@ -1,0 +1,8 @@
+name = "creations-moderne"
+compatibility_date = "2026-11-26"
+pages_build_output_dir = "./public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "creations-moderne-db"
+database_id = "REMPLACER_PAR_ID_D1"
