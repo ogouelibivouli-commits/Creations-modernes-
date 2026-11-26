@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Créations Moderne — objets de décoration pour votre intérieur au Gabon.">
+  <meta name="theme-color" content="#17251f">
+  <title>Créations Moderne | Boutique déco</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">CM</span><span>CRÉATIONS <b>MODERNE</b><small>La beauté dans chaque détail</small></span></a>
+  <nav><a href="#boutique">Boutique</a><a href="#apropos">Notre univers</a><a href="#contact">Contact</a></nav>
+  <button class="cart-button" id="open-cart" aria-label="Ouvrir le panier">Panier <span id="cart-count">0</span></button>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">DÉCORATION • MAISON • ART DE VIVRE</p>
+      <h1>Un intérieur qui<br><em>vous ressemble.</em></h1>
+      <p>Découvrez une sélection d'objets décoratifs pour donner du caractère et de la douceur à votre espace.</p>
+      <a class="primary-link" href="#boutique">Découvrir la collection <span>↗</span></a>
+      <div class="hero-note"><span>✦</span> Une touche de style, livrée au Gabon.</div>
+    </div>
+    <div class="hero-image"><div class="image-label">Collection maison<br><b>Édition contemporaine</b></div></div>
+  </section>
+  <section class="intro" id="apropos"><p class="eyebrow">L'UNIVERS CRÉATIONS MODERNE</p><h2>Les petits détails font<br>les grands intérieurs.</h2><p>Des idées déco sélectionnées avec soin pour embellir votre quotidien.</p></section>
+  <section class="shop" id="boutique">
+    <div class="section-heading"><div><p class="eyebrow">NOTRE SÉLECTION</p><h2>La boutique</h2></div><span class="muted" id="product-count">Collection de lancement</span></div>
+    <div id="products" class="product-grid"><p>Chargement de la collection…</p></div>
+  </section>
+  <section class="banner"><p class="eyebrow">VOTRE MAISON, VOTRE SIGNATURE</p><h2>Faites place à<br><em>l'inspiration.</em></h2><a href="#boutique" class="light-link">Voir les articles →</a></section>
+</main>
+<footer id="contact"><div class="footer-brand">CRÉATIONS MODERNE</div><p>Objets déco & inspirations pour la maison.</p><p>Gabon · Commandes et renseignements par WhatsApp</p><a href="https://wa.me/24174630057" target="_blank" rel="noopener">Nous contacter sur WhatsApp</a><small>© 2026 Créations Moderne. Tous droits réservés.</small></footer>
+<div class="overlay" id="overlay"></div>
+<aside class="cart-panel" id="cart-panel" aria-label="Votre panier">
+  <div class="cart-head"><h2>Votre panier</h2><button id="close-cart" aria-label="Fermer">✕</button></div>
+  <div id="cart-items" class="cart-items"><p class="muted">Votre panier est vide.</p></div>
+  <div class="cart-total"><span>Total</span><strong id="cart-total">0 FCFA</strong></div>
+  <form id="checkout-form">
+    <h3>Informations de livraison</h3>
+    <label>Nom complet<input name="customer_name" required maxlength="100"></label>
+    <label>Téléphone<input name="phone" required inputmode="tel" maxlength="30" placeholder="Ex. 074 00 00 00"></label>
+    <label>Ville<input name="city" required value="Port-Gentil"></label>
+    <label>Adresse de livraison<textarea name="address" required rows="2"></textarea></label>
+    <label>Mode de paiement<select name="payment_method" required><option value="Airtel Money">Airtel Money</option><option value="Moov Money">Moov Money</option><option value="Paiement à confirmer">À convenir</option></select></label>
+    <p class="small-note">La commande sera enregistrée pour confirmation. Le paiement Mobile Money n'est pas encore automatisé.</p>
+    <button class="submit-order" type="submit">Envoyer ma commande</button>
+    <p id="checkout-message" role="status"></p>
+  </form>
+</aside>
+<script src="/app.js" defer></script>
+</body>
+</html>
